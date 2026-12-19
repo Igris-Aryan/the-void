@@ -1,0 +1,21 @@
+{
+  "name": "the-void",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "THE VOID — a procedural 3D sandbox of gravity, matter and isolation.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}

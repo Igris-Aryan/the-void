@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#050609" />
+    <meta name="description" content="THE VOID — an artificial universe of gravity, matter and isolation." />
+    <title>THE VOID</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050609'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23ff4058' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23ff4058'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="THE VOID simulation viewport"></canvas>
+      <div id="ui-root">
+        <div id="hud" class="is-hidden" aria-live="off"></div>
+        <div id="menu-root"></div>
+        <div id="overlay-root"></div>
+        <div id="toast-root" aria-live="polite"></div>
+        <div id="transition-veil" aria-hidden="true">
+          <div class="veil-content">
+            <span class="veil-eyebrow">CROSSING THRESHOLD</span>
+            <strong class="veil-title"></strong>
+            <span class="veil-sub"></span>
+          </div>
+        </div>
+        <div id="loading-screen" class="is-hidden" role="status" aria-live="polite">
+          <div class="loader">
+            <span class="loader-mark"></span>
+            <span class="loader-label">COMPOSING DIMENSION</span>
+            <span class="loader-detail">calibrating physical constants</span>
+            <div class="loader-track"><span class="loader-fill"></span></div>
+            <span class="loader-pct">00%</span>
+          </div>
+        </div>
+        <div id="fatal-error" class="is-hidden" role="alert"></div>
+        <div id="boot-grain" aria-hidden="true"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
